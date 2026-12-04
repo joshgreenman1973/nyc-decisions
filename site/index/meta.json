@@ -1,6 +1,6 @@
 {
-  "total": 19522,
-  "updated_at": "2026-12-03T06:19:13Z",
+  "total": 141773,
+  "updated_at": "2026-12-04T14:32:54Z",
   "sources": [
     {
       "key": "oath-trials",
@@ -10,10 +10,24 @@
       "coverage": "Last 5 years (capped 20,000)"
     },
     {
+      "key": "oath-hearings",
+      "label": "OATH Hearings (summons)",
+      "count": 9993,
+      "shard_bytes": 5146730,
+      "coverage": "Last 180 days (capped 10,000)"
+    },
+    {
+      "key": "ccrb",
+      "label": "CCRB Complaints",
+      "count": 8277,
+      "shard_bytes": 3201535,
+      "coverage": "Last 2 years (capped 15,000)"
+    },
+    {
       "key": "ccrb-penalties",
       "label": "CCRB Penalty Recommendations",
-      "count": 5000,
-      "shard_bytes": 2306140,
+      "count": 15508,
+      "shard_bytes": 7151033,
       "coverage": "All available (capped 20,000)"
     },
     {
@@ -24,11 +38,53 @@
       "coverage": "All, 1974\u2013present"
     },
     {
+      "key": "crol",
+      "label": "City Record Online",
+      "count": 8085,
+      "shard_bytes": 12818090,
+      "coverage": "Last 365 days, substantive notices only (capped 15,000)"
+    },
+    {
+      "key": "hpd-violations",
+      "label": "HPD Class C Violations",
+      "count": 14872,
+      "shard_bytes": 8853985,
+      "coverage": "Last 90 days (capped 15,000); live lookup by address covers all classes"
+    },
+    {
+      "key": "claims",
+      "label": "Claims Against NYC",
+      "count": 23582,
+      "shard_bytes": 10885545,
+      "coverage": "Last 5 years (capped 25,000)"
+    },
+    {
       "key": "council-legislation",
       "label": "City Council Legislation",
       "count": 11622,
       "shard_bytes": 11813004,
       "coverage": "All bills + local laws since 1998"
+    },
+    {
+      "key": "rezoning",
+      "label": "Rezoning Tracker",
+      "count": 1955,
+      "shard_bytes": 3835033,
+      "coverage": "All projects"
+    },
+    {
+      "key": "dohmh-indoor",
+      "label": "DOHMH Indoor Complaints",
+      "count": 20000,
+      "shard_bytes": 9071642,
+      "coverage": "Last 5 years (capped 20,000)"
+    },
+    {
+      "key": "dcwp-complaints",
+      "label": "DCWP Consumer Complaints",
+      "count": 24979,
+      "shard_bytes": 11871344,
+      "coverage": "Last 5 years (capped 25,000)"
     },
     {
       "key": "doi",
@@ -54,68 +110,124 @@
   ],
   "top_agencies": [
     [
+      "DCWP",
+      24979
+    ],
+    [
+      "NYPD",
+      23785
+    ],
+    [
+      "NYC Department of Health",
+      20000
+    ],
+    [
+      "HPD",
+      14872
+    ],
+    [
       "NYC City Council",
       11622
     ],
     [
-      "NYPD",
-      5000
+      "Police Department",
+      6896
+    ],
+    [
+      "Department of Correction",
+      4463
+    ],
+    [
+      "Department of Transportation",
+      4172
+    ],
+    [
+      "Other",
+      2744
+    ],
+    [
+      "SANITATION OTHERS",
+      1783
+    ],
+    [
+      "DEP - BUREAU OF ENV. COMPLIANC",
+      1737
+    ],
+    [
+      "Department of Education",
+      1315
+    ],
+    [
+      "Fire Department",
+      1250
+    ],
+    [
+      "Department of Sanitation",
+      1120
+    ],
+    [
+      "FIRE DEPARTMENT OF NYC",
+      1067
+    ],
+    [
+      "POLICE DEPARTMENT",
+      893
+    ],
+    [
+      "DEPT OF TRANSPORTATION",
+      811
+    ],
+    [
+      "Youth and Community Development",
+      778
+    ],
+    [
+      "Department of Parks & Recration",
+      759
+    ],
+    [
+      "DOS - ENFORCEMENT AGENTS",
+      707
+    ],
+    [
+      "DEPT. OF BUILDINGS",
+      675
+    ],
+    [
+      "MISCELLANEOUS AGENCIES",
+      644
     ],
     [
       "NY Public Employment Relations Board",
       642
     ],
     [
+      "NYC Health + Hospitals",
+      630
+    ],
+    [
+      "Citywide Administrative Services",
+      544
+    ],
+    [
+      "PCS - DOHMH",
+      541
+    ],
+    [
       "Forfeiture",
       512
+    ],
+    [
+      "Dept. of Social Svcs/Human Resources Administration",
+      511
     ],
     [
       "NYC Comptroller",
       500
     ],
     [
-      "Taxi & Limousine",
-      378
-    ],
-    [
-      "Section 75",
-      262
-    ],
-    [
-      "Business Integrity Commission",
-      217
-    ],
-    [
-      "DOI",
-      175
-    ],
-    [
-      "Contract Dispute Resolution Board",
-      72
-    ],
-    [
-      "Administrative Code",
-      62
-    ],
-    [
-      "Loft Board",
-      38
-    ],
-    [
-      "NYC Public Advocate",
-      29
-    ],
-    [
-      "Marriage License",
-      7
-    ],
-    [
-      "Section 72",
-      5
-    ],
-    [
-      "Sections 72/75",
-      1
+      "Health and Mental Hygiene",
+      446
     ]
   ]
 }
