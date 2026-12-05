@@ -1,37 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>The Rest of the Record — OATH Trials (incl. NYPD discipline)</title><link>https://joshgreenman1973.github.io/nyc-decisions/feeds/oath-trials.xml</link><description>The Rest of the Record feed: The Rest of the Record — OATH Trials (incl. NYPD discipline)</description><atom:link href="https://joshgreenman1973.github.io/nyc-decisions/feeds/oath-trials.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 14:32:54 +0000</lastBuildDate><item><title>Matter of various, tenant (06/15/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=231625</link><description>Outcome: 86 - Loft Board -- Application Denied
-
-PO - LFT - Protected Occupancy Status — 302 Butler Street, Brooklyn</description><guid isPermaLink="false">oath-trials-8e4b4d32392a</guid><pubDate>Mon, 15 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Department of Consumer and  Worker Protection v. Schultz, Mirka (06/17/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=252231</link><description>Outcome: 53 - Licensee Fined
-
-Q1 - License matters (other than TLC)</description><guid isPermaLink="false">oath-trials-d025d1cc1c76</guid><pubDate>Mon, 15 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Hernandez, Oscar (06/18/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=262184</link><description>Outcome: U - Recommendation upheld in full
-
-01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-65cfab6dfc8e</guid><pubDate>Thu, 18 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Department of Buildings v. Singh, Pritam (06/23/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=252299</link><description>Outcome: U - Recommendation upheld in full
-
-Q1 - License matters (other than TLC)</description><guid isPermaLink="false">oath-trials-9747eb8922a7</guid><pubDate>Tue, 23 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Navesink Prestige LLC v. Department of Design and Construction (06/24/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=241426</link><description>Outcome: N/A
-
-P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-trials-31b06521e4bf</guid><pubDate>Wed, 24 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Navesink Prestige LLC v. Department of Design and Construction (06/24/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=241427</link><description>Outcome: N/A
-
-P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-trials-7d8e482b11d4</guid><pubDate>Wed, 24 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Nomamien, Owen (06/24/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=262188</link><description>Outcome: U - Recommendation upheld in full
-
-01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-b1fb30af6ac7</guid><pubDate>Wed, 24 Jun 2026 12:00:00 +0000</pubDate></item><item><title>IPC Resiliency Partners  v. Department of Design and Construction (06/25/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=251707</link><description>Outcome: N/A
-
-P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-trials-3a680eb57891</guid><pubDate>Thu, 25 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Jacobi Hospital Center v. Yap, Gerard N (06/25/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260009</link><description>Outcome: U - Recommendation upheld in full
-
-N1 - Absent without official leave</description><guid isPermaLink="false">oath-trials-0ff7e181fb13</guid><pubDate>Thu, 25 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Police Department v. Cromwell, Zavien (06/25/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=262251</link><description>Outcome: N/A
-
-X10 - Forefeiture - Vehicles</description><guid isPermaLink="false">oath-trials-5901905cdfec</guid><pubDate>Thu, 25 Jun 2026 12:00:00 +0000</pubDate></item><item><title>Department of Correction v. Saul, Sasha (06/26/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260678</link><description>Outcome: U - Recommendation upheld in full
-
-N3 - Sick leave violations -- leaving residence without authorization</description><guid isPermaLink="false">oath-trials-757d3c49644c</guid><pubDate>Fri, 26 Jun 2026 12:00:00 +0000</pubDate></item><item><title>SLSCO, LTD v. Department of Design and Construction (07/01/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260335</link><description>Outcome: N/A
-
-P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-trials-210e3a45b63c</guid><pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate></item><item><title>Bellevue Hospital Center v. Alexis, Nick (07/01/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260654</link><description>Outcome: U - Recommendation upheld in full
-
-N2 - Sick leave violations -- excessive absence or use of sick leave</description><guid isPermaLink="false">oath-trials-1c5604e6b2a1</guid><pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. BULLERT, PIOTR R (07/01/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=261550</link><description>Outcome: U - Recommendation upheld in full
-
-04 - Fitness Drug Use</description><guid isPermaLink="false">oath-trials-0dece4ef302c</guid><pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Christopher Niemczyk and Sarah Lowen (07/02/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=240523</link><description>Outcome: 85 - Loft Board -- Application Granted
-
-TR - LFT - Coverage (Tenant) — 135 Kent Avenue, Brooklyn</description><guid isPermaLink="false">oath-trials-72ce7a379970</guid><pubDate>Thu, 02 Jul 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Christopher Niemczyk and Sarah Lowen (07/02/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=240882</link><description>Outcome: 85 - Loft Board -- Application Granted
-
-TA - LFT - Rent (Tenant) — 135 Kent Avenue, Brooklyn</description><guid isPermaLink="false">oath-trials-117f3f9d9e6c</guid><pubDate>Thu, 02 Jul 2026 12:00:00 +0000</pubDate></item><item><title>Matter of 135 Kent LLC (07/02/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=240985</link><description>Outcome: 85 - Loft Board -- Application Granted
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>The Rest of the Record — OATH Trials (incl. NYPD discipline)</title><link>https://joshgreenman1973.github.io/nyc-decisions/feeds/oath-trials.xml</link><description>The Rest of the Record feed: The Rest of the Record — OATH Trials (incl. NYPD discipline)</description><atom:link href="https://joshgreenman1973.github.io/nyc-decisions/feeds/oath-trials.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Sat, 05 Dec 2026 15:16:32 +0000</lastBuildDate><item><title>Matter of 135 Kent LLC (07/02/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=240985</link><description>Outcome: 85 - Loft Board -- Application Granted
 
 TR - LFT - Coverage (Tenant) — 135 Kent Avenue, Brooklyn</description><guid isPermaLink="false">oath-trials-4350ec2a0dbf</guid><pubDate>Thu, 02 Jul 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Christopher Niemczyk &amp; Sarah Lowen (07/02/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=241063</link><description>Outcome: 85 - Loft Board -- Application Granted
 
@@ -71,7 +39,7 @@ Q1 - License matters (other than TLC)</description><guid isPermaLink="false">oat
 
 N1 - Absent without official leave</description><guid isPermaLink="false">oath-trials-0fac86015614</guid><pubDate>Mon, 24 Aug 2026 12:00:00 +0000</pubDate></item><item><title>Human Resources Administration v. Bamgbose, Oluwale (09/01/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=262412</link><description>Outcome: 31 - Sec 75 --Terminated
 
-K1 - Criminal activity off-duty or beyond scope of duties</description><guid isPermaLink="false">oath-trials-10e8a9ebec84</guid><pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate></item><item><title>Department of Sanitation v. FEMIA, MICHAEL (09/03/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=251071</link><description>Outcome: 32 - Sec 75 --Suspended
+K1 - Criminal activity off-duty or beyond scope of duties</description><guid isPermaLink="false">oath-trials-10e8a9ebec84</guid><pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate></item><item><title>Department of Sanitation v. FEMIA, MICHAEL (09/03/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=251071</link><description>Outcome: X - Other decision / disposition
 
 K4 - Insubordination -- failure to obey orders or agency rules</description><guid isPermaLink="false">oath-trials-414a2998a216</guid><pubDate>Thu, 03 Sep 2026 12:00:00 +0000</pubDate></item><item><title>Administration for Children's Services v. Reid, Davon (09/11/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=261188</link><description>Outcome: 31 - Sec 75 --Terminated
 
@@ -93,10 +61,42 @@ P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-tria
 
 P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-trials-421a9e957438</guid><pubDate>Thu, 08 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Department of Correction v. Jones, Lee (10/09/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260643</link><description>Outcome: 31 - Sec 75 --Terminated
 
-N6 - Excessive lateness</description><guid isPermaLink="false">oath-trials-bc544e059395</guid><pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Phuntsok, Sonam (10/13/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270666</link><description>Outcome: 112 - License Suspended
+N6 - Excessive lateness</description><guid isPermaLink="false">oath-trials-bc544e059395</guid><pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Phuntsok, Sonam (10/13/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270666</link><description>Outcome: U - Recommendation upheld in full
 
 01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-b35cd8211dbe</guid><pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Department of Buildings v. Shteto, Stefanos (10/14/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=251531</link><description>Outcome: 51 - License Revoked
 
 Q2 - Other building code cases</description><guid isPermaLink="false">oath-trials-2cc589d35847</guid><pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Akter, Mahamuda (10/21/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=261728</link><description>Outcome: 113 - Licensee Fined
 
-08 - Disc. Rev. Serious Misconduct</description><guid isPermaLink="false">oath-trials-207ddbb718a0</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item></channel></rss>
+08 - Disc. Rev. Serious Misconduct</description><guid isPermaLink="false">oath-trials-207ddbb718a0</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Moses, Tracey (10/21/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270790</link><description>Outcome: U - Recommendation upheld in full
+
+01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-a50f752c2f3f</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Police Department v. Mabry, Joshua (10/22/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270782</link><description>Outcome: N/A
+
+X10 - Forefeiture - Vehicles</description><guid isPermaLink="false">oath-trials-2ab286bfab22</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Hammouri, Qusai (10/29/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=242569</link><description>Outcome: 85 - Loft Board -- Application Granted
+
+PO - LFT - Protected Occupancy Status — 114 Forrest Street, Brooklyn</description><guid isPermaLink="false">oath-trials-eaa419bf52f7</guid><pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Jasper Socia &amp; Kai Brown (10/29/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260138</link><description>Outcome: 85 - Loft Board -- Application Granted
+
+PO - LFT - Protected Occupancy Status — 435 Broadway, Brooklyn</description><guid isPermaLink="false">oath-trials-35380d0cf39a</guid><pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Shah, Syed (11/02/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270946</link><description>Outcome: U - Recommendation upheld in full
+
+01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-dca956829a61</guid><pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Police Department v. Hernandez, Jose (11/05/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270347</link><description>Outcome: N/A
+
+X10 - Forefeiture - Vehicles</description><guid isPermaLink="false">oath-trials-c319f6033f4b</guid><pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Golfa, Amadou (11/05/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=270775</link><description>Outcome: 116 - Licensee not in Violation
+
+01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-c1fbaaa3f41d</guid><pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Koepke, Max (11/09/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=252040</link><description>Outcome: 86 - Loft Board -- Application Denied
+
+PO - LFT - Protected Occupancy Status — 99 Commercial Street</description><guid isPermaLink="false">oath-trials-7556a29de2c8</guid><pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Deutsch, Stuart (11/09/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260453</link><description>Outcome: 86 - Loft Board -- Application Denied
+
+PO - LFT - Protected Occupancy Status — 99 Commercial</description><guid isPermaLink="false">oath-trials-fa6ad961b920</guid><pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Matter of Williams, Matthew (11/09/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260452</link><description>Outcome: 86 - Loft Board -- Application Denied
+
+PO - LFT - Protected Occupancy Status — 99 Commercial</description><guid isPermaLink="false">oath-trials-8c6624d2b7c1</guid><pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Police Department v. Terrero, Manuel A Sarita (11/13/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=271035</link><description>Outcome: N/A
+
+X10 - Forefeiture - Vehicles</description><guid isPermaLink="false">oath-trials-7f04435d036f</guid><pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Department of Consumer and  Worker Protection v. Buitron, Angel G (11/16/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=260432</link><description>Outcome: N/A
+
+Q19 - Unfair Trade Practices (DCA)</description><guid isPermaLink="false">oath-trials-b0f4bf1e956c</guid><pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Taxi and Limousine Commission v. Jean Louis, Jackson (11/18/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=271068</link><description>Outcome: 112 - License Suspended
+
+01 - Susp. Arrest</description><guid isPermaLink="false">oath-trials-8f17586033ab</guid><pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate></item><item><title>C &amp; L Contracting CORP v. Department of Design and Construction (11/20/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=251471</link><description>Outcome: N/A
+
+P4 - CD - Construction Contract</description><guid isPermaLink="false">oath-trials-c5fc438a2fc5</guid><pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Department of Buildings v. 360 Bronx Holdings LLC (11/24/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=262079</link><description>Outcome: 164 - Penalty Imposed (FTF)
+
+Q24 - Emissions failure to file (DOB)</description><guid isPermaLink="false">oath-trials-4fdfd4315eeb</guid><pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate></item><item><title>Human Resources Administration v. Jules, Danielle (11/24/2026)</title><link>https://data.cityofnewyork.us/d/y3hw-z6bm/explore?q=262405</link><description>Outcome: 31 - Sec 75 --Terminated
+
+N1 - Absent without official leave</description><guid isPermaLink="false">oath-trials-ee68d1067035</guid><pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate></item></channel></rss>
