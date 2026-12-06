@@ -1,6 +1,6 @@
 {
-  "total": 60742,
-  "updated_at": "2026-12-05T15:16:32Z",
+  "total": 76199,
+  "updated_at": "2026-12-06T15:23:55Z",
   "sources": [
     {
       "key": "oath-trials",
@@ -12,22 +12,22 @@
     {
       "key": "oath-hearings",
       "label": "OATH Hearings (summons)",
-      "count": 2295,
-      "shard_bytes": 1067417,
+      "count": 7217,
+      "shard_bytes": 3672212,
       "coverage": "Last 180 days (capped 10,000)"
     },
     {
       "key": "ccrb",
       "label": "CCRB Complaints",
-      "count": 5000,
-      "shard_bytes": 1927344,
+      "count": 8259,
+      "shard_bytes": 3194567,
       "coverage": "Last 2 years (capped 15,000)"
     },
     {
       "key": "ccrb-penalties",
       "label": "CCRB Penalty Recommendations",
-      "count": 15523,
-      "shard_bytes": 7158020,
+      "count": 5000,
+      "shard_bytes": 2306060,
       "coverage": "All available (capped 20,000)"
     },
     {
@@ -40,50 +40,43 @@
     {
       "key": "crol",
       "label": "City Record Online",
-      "count": 8053,
-      "shard_bytes": 12763300,
+      "count": 8026,
+      "shard_bytes": 12719109,
       "coverage": "Last 365 days, substantive notices only (capped 15,000)"
     },
     {
       "key": "hpd-violations",
       "label": "HPD Class C Violations",
-      "count": 10000,
-      "shard_bytes": 5927727,
+      "count": 5000,
+      "shard_bytes": 2972451,
       "coverage": "Last 90 days (capped 15,000); live lookup by address covers all classes"
     },
     {
-      "key": "council-legislation",
-      "label": "City Council Legislation",
-      "count": 10000,
-      "shard_bytes": 10959623,
-      "coverage": "All bills + local laws since 1998"
-    },
-    {
-      "key": "rezoning",
-      "label": "Rezoning Tracker",
-      "count": 1955,
-      "shard_bytes": 3835033,
-      "coverage": "All projects"
+      "key": "claims",
+      "label": "Claims Against NYC",
+      "count": 4972,
+      "shard_bytes": 2290856,
+      "coverage": "Last 5 years (capped 25,000)"
     },
     {
       "key": "dohmh-indoor",
       "label": "DOHMH Indoor Complaints",
-      "count": 5000,
-      "shard_bytes": 2271028,
+      "count": 15000,
+      "shard_bytes": 6807980,
       "coverage": "Last 5 years (capped 20,000)"
     },
     {
-      "key": "doi",
-      "label": "DOI Reports",
-      "count": 175,
-      "shard_bytes": 70615,
-      "coverage": "All reports, 2002\u2013present (via Wayback CDX)"
+      "key": "dcwp-complaints",
+      "label": "DCWP Consumer Complaints",
+      "count": 19984,
+      "shard_bytes": 9490651,
+      "coverage": "Last 5 years (capped 25,000)"
     },
     {
       "key": "nyc-comptroller",
       "label": "NYC Comptroller",
       "count": 500,
-      "shard_bytes": 1839375,
+      "shard_bytes": 1835809,
       "coverage": "Most recent 500 reports"
     },
     {
@@ -96,36 +89,72 @@
   ],
   "top_agencies": [
     [
-      "NYPD",
-      20523
-    ],
-    [
-      "HPD",
-      10000
-    ],
-    [
-      "NYC City Council",
-      10000
+      "DCWP",
+      19984
     ],
     [
       "NYC Department of Health",
+      15000
+    ],
+    [
+      "NYPD",
+      13259
+    ],
+    [
+      "HPD",
       5000
     ],
     [
+      "Police Department",
+      1699
+    ],
+    [
       "SANITATION OTHERS",
-      865
+      1436
+    ],
+    [
+      "Department of Correction",
+      1070
+    ],
+    [
+      "DEP - BUREAU OF ENV. COMPLIANC",
+      982
+    ],
+    [
+      "DEPT OF TRANSPORTATION",
+      821
+    ],
+    [
+      "Department of Transportation",
+      786
     ],
     [
       "Youth and Community Development",
       777
     ],
     [
+      "FIRE DEPARTMENT OF NYC",
+      724
+    ],
+    [
       "NY Public Employment Relations Board",
       642
     ],
     [
+      "DOS - ENFORCEMENT AGENTS",
+      615
+    ],
+    [
+      "DEPT. OF BUILDINGS",
+      592
+    ],
+    [
+      "Other",
+      577
+    ],
+    [
       "Citywide Administrative Services",
-      543
+      541
     ],
     [
       "Forfeiture",
@@ -133,31 +162,43 @@
     ],
     [
       "Dept. of Social Svcs/Human Resources Administration",
-      511
+      510
     ],
     [
       "NYC Comptroller",
       500
     ],
     [
+      "POLICE DEPARTMENT",
+      457
+    ],
+    [
       "Health and Mental Hygiene",
-      442
+      441
     ],
     [
       "Administration for Children's Services",
       433
     ],
     [
-      "HOUSING PRESERVATION AND DEVELOPMENT (HPD)",
-      398
-    ],
-    [
       "Environmental Protection",
       394
     ],
     [
+      "MISCELLANEOUS AGENCIES",
+      384
+    ],
+    [
       "Taxi & Limousine",
       382
+    ],
+    [
+      "PCS - DOHMH",
+      356
+    ],
+    [
+      "Fire Department",
+      341
     ],
     [
       "Mayor's Office of Contract Services",
@@ -165,55 +206,7 @@
     ],
     [
       "Transportation",
-      328
-    ],
-    [
-      "POLICE DEPARTMENT",
-      315
-    ],
-    [
-      "Parks and Recreation",
-      280
-    ],
-    [
-      "Homeless Services",
-      277
-    ],
-    [
-      "Section 75",
-      263
-    ],
-    [
-      "DOS - ENFORCEMENT AGENTS",
-      261
-    ],
-    [
-      "Design and Construction",
-      259
-    ],
-    [
-      "DEPARTMENT OF TRANSPORTATION (DOT)",
-      245
-    ],
-    [
-      "Aging",
-      231
-    ],
-    [
-      "Business Integrity Commission",
-      224
-    ],
-    [
-      "Information Technology and Telecommunications",
-      216
-    ],
-    [
-      "Office of the Mayor",
-      214
-    ],
-    [
-      "Housing Preservation and Development",
-      209
+      325
     ]
   ]
 }
