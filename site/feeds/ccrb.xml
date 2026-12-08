@@ -1,71 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>The Rest of the Record — CCRB Complaints</title><link>https://joshgreenman1973.github.io/nyc-decisions/feeds/ccrb.xml</link><description>The Rest of the Record feed: The Rest of the Record — CCRB Complaints</description><atom:link href="https://joshgreenman1973.github.io/nyc-decisions/feeds/ccrb.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Sun, 06 Dec 2026 15:23:55 +0000</lastBuildDate><item><title>CCRB complaint #202611018 — Moving violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611018</link><description>Outcome: Complainant Uncooperative
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>The Rest of the Record — CCRB Complaints</title><link>https://joshgreenman1973.github.io/nyc-decisions/feeds/ccrb.xml</link><description>The Rest of the Record feed: The Rest of the Record — CCRB Complaints</description><atom:link href="https://joshgreenman1973.github.io/nyc-decisions/feeds/ccrb.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Tue, 08 Dec 2026 17:50:36 +0000</lastBuildDate><item><title>CCRB complaint #202611226 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611226</link><description>Outcome: SRAD Closure
 
-Park</description><guid isPermaLink="false">ccrb-b4cf9ce8aa1c</guid><pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611031 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611031</link><description>Outcome: SRAD Closure
+</description><guid isPermaLink="false">ccrb-e62e16b2590d</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611219 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611219</link><description>Outcome: SRAD Closure
 
-Street/highway</description><guid isPermaLink="false">ccrb-fe145d4bde95</guid><pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611214 — PD telephones CV</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611214</link><description>Outcome: SRAD Closure
+Hospital</description><guid isPermaLink="false">ccrb-cb9d15d6c863</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611247 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611247</link><description>Outcome: SRAD Closure
 
-Apartment/house</description><guid isPermaLink="false">ccrb-2530026b0d2d</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611201 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611201</link><description>Outcome: SRAD Closure
+Street/highway</description><guid isPermaLink="false">ccrb-8849e4981552</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611268 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611268</link><description>Outcome: Complainant Uncooperative
 
-Street/highway</description><guid isPermaLink="false">ccrb-305c59f7fa0e</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611036 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611036</link><description>Outcome: SRAD Closure
+Police building</description><guid isPermaLink="false">ccrb-98f666b341c5</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611277 — Report-dispute</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611277</link><description>Outcome: Closed - Pending Litigation
 
-Apartment/house</description><guid isPermaLink="false">ccrb-25d78e043eb7</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611061 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611061</link><description>Outcome: SRAD Closure
+Street/highway</description><guid isPermaLink="false">ccrb-f81ef58bb14e</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611253 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611253</link><description>Outcome: SRAD Closure
 
-Police building</description><guid isPermaLink="false">ccrb-4b76b538e749</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611076 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611076</link><description>Outcome: SRAD Closure
+Subway station/train</description><guid isPermaLink="false">ccrb-0791348cb227</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611220 — C/V telephoned PCT</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611220</link><description>Outcome: SRAD Closure
 
-Commercial building</description><guid isPermaLink="false">ccrb-2039e7d4cf30</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611077 — PD suspected C/V of violation/crime - subway</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611077</link><description>Outcome: SRAD Closure
-
-Subway station/train</description><guid isPermaLink="false">ccrb-2c68ff4b6eec</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611075 — Other violation of VTL</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611075</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-e5fb7c68b00b</guid><pubDate>Tue, 20 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611173 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611173</link><description>Outcome: Complainant Unavailable
-
-Residential building</description><guid isPermaLink="false">ccrb-590a897023fa</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611094 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611094</link><description>Outcome: SRAD Closure
-
-Police building</description><guid isPermaLink="false">ccrb-fe5d29a0a0da</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611095 — Parking violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611095</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-f3be07ab483a</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202609578 — Execution of arrest/bench warrant</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202609578</link><description>Outcome: Closed - Pending Litigation
-
-Apartment/house</description><guid isPermaLink="false">ccrb-95a51958bafa</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611118 — Report-dispute</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611118</link><description>Outcome: SRAD Closure
-
-Apartment/house</description><guid isPermaLink="false">ccrb-438b4ac898b2</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611136 — C/V requested info from officer</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611136</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-b058916cee69</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611139 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611139</link><description>Outcome: Closed - Pending Litigation
-
-Street/highway</description><guid isPermaLink="false">ccrb-4f31a9bb0983</guid><pubDate>Wed, 21 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611143 — PD telephones CV</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611143</link><description>Outcome: SRAD Closure
-
-Phone</description><guid isPermaLink="false">ccrb-16066e4e9d5e</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611162 — PD suspected C/V of violation/crime - subway</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611162</link><description>Outcome: Victim Unidentified
-
-Subway station/train</description><guid isPermaLink="false">ccrb-27b02a0e9185</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611176 — CV already in custody</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611176</link><description>Outcome: Closed - Pending Litigation
-
-Police building</description><guid isPermaLink="false">ccrb-c0d03817925f</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611180 — Execution of arrest/bench warrant</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611180</link><description>Outcome: SRAD Closure
-
-Apartment/house</description><guid isPermaLink="false">ccrb-955805f5d73e</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611191 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611191</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-d0d059db3a62</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611182 — CV already in custody</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611182</link><description>Outcome: Closed - Pending Litigation
-
-Police building</description><guid isPermaLink="false">ccrb-a8b07b35fd7e</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611183 — Report-dispute</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611183</link><description>Outcome: Closed - Pending Litigation
-
-Apartment/house</description><guid isPermaLink="false">ccrb-08dcd8407a76</guid><pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611167 — Moving violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611167</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-a4c2259f058a</guid><pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611205 — PD telephones CV</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611205</link><description>Outcome: SRAD Closure
-
-Phone</description><guid isPermaLink="false">ccrb-67b53161f394</guid><pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611113 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611113</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-3a3fb97c9c8c</guid><pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611227 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611227</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-0f2d064fb1f7</guid><pubDate>Fri, 23 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611249 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611249</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-f419ad789bbb</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611226 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611226</link><description>Outcome: SRAD Closure
-
-</description><guid isPermaLink="false">ccrb-e62e16b2590d</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611247 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611247</link><description>Outcome: SRAD Closure
-
-Street/highway</description><guid isPermaLink="false">ccrb-8849e4981552</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611219 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611219</link><description>Outcome: SRAD Closure
-
-Hospital</description><guid isPermaLink="false">ccrb-cb9d15d6c863</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611220 — C/V telephoned PCT</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611220</link><description>Outcome: SRAD Closure
-
-Phone</description><guid isPermaLink="false">ccrb-049cad556bb1</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611253 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611253</link><description>Outcome: SRAD Closure
-
-Subway station/train</description><guid isPermaLink="false">ccrb-0791348cb227</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611241 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611241</link><description>Outcome: SRAD Closure
+Phone</description><guid isPermaLink="false">ccrb-049cad556bb1</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611241 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611241</link><description>Outcome: SRAD Closure
 
 Street/highway</description><guid isPermaLink="false">ccrb-5bd972453d78</guid><pubDate>Sat, 24 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611267 — C/V requested info from officer</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611267</link><description>Outcome: SRAD Closure
 
@@ -77,26 +25,78 @@ Street/highway</description><guid isPermaLink="false">ccrb-37d79ec6804c</guid><p
 
 Phone</description><guid isPermaLink="false">ccrb-7c9d37b1cd2b</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611326 — C/V at PCT to retrieve property</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611326</link><description>Outcome: SRAD Closure
 
-Police building</description><guid isPermaLink="false">ccrb-8ad4ab286229</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611327 — C/V at PCT to file complaint of officer misconduct</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611327</link><description>Outcome: SRAD Closure
+Police building</description><guid isPermaLink="false">ccrb-8ad4ab286229</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611297 — Aided case</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611297</link><description>Outcome: Complainant Uncooperative
+
+Apartment/house</description><guid isPermaLink="false">ccrb-b1e59c30f185</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611327 — C/V at PCT to file complaint of officer misconduct</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611327</link><description>Outcome: SRAD Closure
 
 Police building</description><guid isPermaLink="false">ccrb-acc4981e88b5</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611317 — Report-dispute</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611317</link><description>Outcome: SRAD Closure
 
 Commercial building</description><guid isPermaLink="false">ccrb-ef3328429313</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611328 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611328</link><description>Outcome: Closed - Pending Litigation
 
-Commercial building</description><guid isPermaLink="false">ccrb-d845da12311e</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611322 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611322</link><description>Outcome: SRAD Closure
+Commercial building</description><guid isPermaLink="false">ccrb-d845da12311e</guid><pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611306 — PD suspected C/V of violation/crime - auto</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611306</link><description>Outcome: Closed - Pending Litigation
+
+Street/highway</description><guid isPermaLink="false">ccrb-955ad426dcfc</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611312 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611312</link><description>Outcome: Closed - Pending Litigation
+
+Street/highway</description><guid isPermaLink="false">ccrb-02515e01b29c</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611322 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611322</link><description>Outcome: SRAD Closure
 
 Street/highway</description><guid isPermaLink="false">ccrb-f63950dbe73a</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611330 — C/V telephoned PCT</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611330</link><description>Outcome: SRAD Closure
 
-Phone</description><guid isPermaLink="false">ccrb-178305befe43</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611370 — Moving violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611370</link><description>Outcome: SRAD Closure
+Phone</description><guid isPermaLink="false">ccrb-178305befe43</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611336 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611336</link><description>Outcome: Closed - Pending Litigation
+
+Street/highway</description><guid isPermaLink="false">ccrb-ec71758832ac</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611350 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611350</link><description>Outcome: Complainant Unavailable
+
+Apartment/house</description><guid isPermaLink="false">ccrb-a7dd0e363801</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611370 — Moving violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611370</link><description>Outcome: SRAD Closure
 
 Street/highway</description><guid isPermaLink="false">ccrb-e6ed01abb159</guid><pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611352 — CV already in custody</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611352</link><description>Outcome: SRAD Closure
 
-Police building</description><guid isPermaLink="false">ccrb-a35849c975b6</guid><pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611474 — Parking violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611474</link><description>Outcome: SRAD Closure
+Police building</description><guid isPermaLink="false">ccrb-a35849c975b6</guid><pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611441 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611441</link><description>Outcome: Complainant Unavailable
 
-Street/highway</description><guid isPermaLink="false">ccrb-3a4af6337d94</guid><pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611590 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611590</link><description>Outcome: SRAD Closure
+Street/highway</description><guid isPermaLink="false">ccrb-e5e76d69af62</guid><pubDate>Thu, 29 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611471 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611471</link><description>Outcome: Closed - Pending Litigation
 
-Street/highway</description><guid isPermaLink="false">ccrb-9337a1ba350a</guid><pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611697 — No contact</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611697</link><description>Outcome: SRAD Closure
+Street/highway</description><guid isPermaLink="false">ccrb-3e977de4dd30</guid><pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611474 — Parking violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611474</link><description>Outcome: SRAD Closure
+
+Street/highway</description><guid isPermaLink="false">ccrb-3a4af6337d94</guid><pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611539 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611539</link><description>Outcome: Closed - Pending Litigation
+
+Park</description><guid isPermaLink="false">ccrb-401121d5dfa9</guid><pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611488 — CV already in custody</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611488</link><description>Outcome: Closed - Pending Litigation
+
+Police building</description><guid isPermaLink="false">ccrb-fcf3396bc26b</guid><pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611473 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611473</link><description>Outcome: Complainant Unavailable
+
+Apartment/house</description><guid isPermaLink="false">ccrb-c722015e604b</guid><pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611475 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611475</link><description>Outcome: Complaint Withdrawn
+
+NYCHA</description><guid isPermaLink="false">ccrb-e32b271859cd</guid><pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611590 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611590</link><description>Outcome: SRAD Closure
+
+Street/highway</description><guid isPermaLink="false">ccrb-9337a1ba350a</guid><pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611659 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611659</link><description>Outcome: Closed - Pending Litigation
+
+Public space/building</description><guid isPermaLink="false">ccrb-510084c58e3a</guid><pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611565 — Moving violation</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611565</link><description>Outcome: Closed - Pending Litigation
+
+Street/highway</description><guid isPermaLink="false">ccrb-80f50f19f074</guid><pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611601 — CV already in custody</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611601</link><description>Outcome: Closed - Pending Litigation
+
+Police building</description><guid isPermaLink="false">ccrb-9b832e0cf9d6</guid><pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611594 — PD suspected C/V of violation/crime - bldg</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611594</link><description>Outcome: SRAD Closure
+
+Public space/building</description><guid isPermaLink="false">ccrb-805ba8e43eca</guid><pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611667 — PD suspected C/V of violation/crime - street</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611667</link><description>Outcome: Closed - Pending Litigation
+
+Street/highway</description><guid isPermaLink="false">ccrb-d968529ceccc</guid><pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611697 — No contact</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611697</link><description>Outcome: SRAD Closure
 
 Phone</description><guid isPermaLink="false">ccrb-2e78a08aab91</guid><pubDate>Thu, 05 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611725 — Other violation of VTL</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611725</link><description>Outcome: SRAD Closure
 
-Street/highway</description><guid isPermaLink="false">ccrb-719b9a90d932</guid><pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate></item></channel></rss>
+Street/highway</description><guid isPermaLink="false">ccrb-719b9a90d932</guid><pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611734 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611734</link><description>Outcome: SRAD Closure
+
+Phone</description><guid isPermaLink="false">ccrb-3d1833477417</guid><pubDate>Sun, 08 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611729 — Report of other crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611729</link><description>Outcome: Closed - Pending Litigation
+
+Apartment/house</description><guid isPermaLink="false">ccrb-4bccadffb632</guid><pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611818 — PD suspected C/V of violation/crime - auto</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611818</link><description>Outcome: Complainant Uncooperative
+
+Street/highway</description><guid isPermaLink="false">ccrb-731c7baa3fe7</guid><pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202611801 — Report-dispute</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202611801</link><description>Outcome: Closed - Pending Litigation
+
+Street/highway</description><guid isPermaLink="false">ccrb-33d9332f4921</guid><pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202612041 — PD suspected C/V of violation/crime - bldg</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202612041</link><description>Outcome: SRAD Closure
+
+Police building</description><guid isPermaLink="false">ccrb-45bce95bf019</guid><pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202612060 — Report-dispute</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202612060</link><description>Outcome: SRAD Closure
+
+Hospital</description><guid isPermaLink="false">ccrb-e11a41ac04fe</guid><pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202612091 — C/V requested investigation of crime</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202612091</link><description>Outcome: SRAD Closure
+
+</description><guid isPermaLink="false">ccrb-4c9f65a97234</guid><pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202612101 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202612101</link><description>Outcome: SRAD Closure
+
+Street/highway</description><guid isPermaLink="false">ccrb-41f14daad1db</guid><pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202612144 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202612144</link><description>Outcome: SRAD Closure
+
+</description><guid isPermaLink="false">ccrb-c5cf7f0cbcfe</guid><pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate></item><item><title>CCRB complaint #202612570 — Other</title><link>https://data.cityofnewyork.us/d/2mby-ccnw/explore?q=202612570</link><description>Outcome: SRAD Closure
+
+Apartment/house</description><guid isPermaLink="false">ccrb-0f17ec9316ed</guid><pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>

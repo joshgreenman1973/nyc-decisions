@@ -1,12 +1,12 @@
 {
-  "total": 34857,
-  "updated_at": "2026-12-07T18:31:18Z",
+  "total": 26986,
+  "updated_at": "2026-12-08T17:50:36Z",
   "sources": [
     {
       "key": "oath-trials",
       "label": "OATH Trials (incl. NYPD discipline)",
-      "count": 1566,
-      "shard_bytes": 668467,
+      "count": 1565,
+      "shard_bytes": 668041,
       "coverage": "Last 5 years (capped 20,000)"
     },
     {
@@ -15,6 +15,20 @@
       "count": 2295,
       "shard_bytes": 1067544,
       "coverage": "Last 180 days (capped 10,000)"
+    },
+    {
+      "key": "ccrb",
+      "label": "CCRB Complaints",
+      "count": 5000,
+      "shard_bytes": 1928091,
+      "coverage": "Last 2 years (capped 15,000)"
+    },
+    {
+      "key": "ccrb-penalties",
+      "label": "CCRB Penalty Recommendations",
+      "count": 10000,
+      "shard_bytes": 4610636,
+      "coverage": "All available (capped 20,000)"
     },
     {
       "key": "perb",
@@ -26,43 +40,22 @@
     {
       "key": "crol",
       "label": "City Record Online",
-      "count": 8028,
-      "shard_bytes": 12722060,
+      "count": 5000,
+      "shard_bytes": 7883725,
       "coverage": "Last 365 days, substantive notices only (capped 15,000)"
     },
     {
-      "key": "council-legislation",
-      "label": "City Council Legislation",
-      "count": 11622,
-      "shard_bytes": 11813004,
-      "coverage": "All bills + local laws since 1998"
-    },
-    {
-      "key": "dohmh-indoor",
-      "label": "DOHMH Indoor Complaints",
-      "count": 5000,
-      "shard_bytes": 2271521,
-      "coverage": "Last 5 years (capped 20,000)"
-    },
-    {
-      "key": "dcwp-complaints",
-      "label": "DCWP Consumer Complaints",
-      "count": 5000,
-      "shard_bytes": 2356094,
-      "coverage": "Last 5 years (capped 25,000)"
-    },
-    {
-      "key": "doi",
-      "label": "DOI Reports",
-      "count": 175,
-      "shard_bytes": 70615,
-      "coverage": "All reports, 2002\u2013present (via Wayback CDX)"
+      "key": "rezoning",
+      "label": "Rezoning Tracker",
+      "count": 1955,
+      "shard_bytes": 3835033,
+      "coverage": "All projects"
     },
     {
       "key": "nyc-comptroller",
       "label": "NYC Comptroller",
       "count": 500,
-      "shard_bytes": 1839375,
+      "shard_bytes": 1835808,
       "coverage": "Most recent 500 reports"
     },
     {
@@ -75,80 +68,56 @@
   ],
   "top_agencies": [
     [
-      "NYC City Council",
-      11622
-    ],
-    [
-      "NYC Department of Health",
-      5000
-    ],
-    [
-      "DCWP",
-      5000
+      "NYPD",
+      15000
     ],
     [
       "SANITATION OTHERS",
       865
     ],
     [
-      "Youth and Community Development",
-      777
-    ],
-    [
       "NY Public Employment Relations Board",
       642
     ],
     [
-      "Citywide Administrative Services",
-      541
+      "Youth and Community Development",
+      616
     ],
     [
       "Forfeiture",
       515
     ],
     [
-      "Dept. of Social Svcs/Human Resources Administration",
-      510
-    ],
-    [
       "NYC Comptroller",
       500
     ],
     [
-      "Health and Mental Hygiene",
-      442
-    ],
-    [
-      "Administration for Children's Services",
-      433
-    ],
-    [
-      "Environmental Protection",
-      394
+      "HOUSING PRESERVATION AND DEVELOPMENT (HPD)",
+      398
     ],
     [
       "Taxi & Limousine",
-      381
+      380
     ],
     [
-      "Mayor's Office of Contract Services",
-      329
+      "Citywide Administrative Services",
+      336
     ],
     [
-      "Transportation",
-      325
+      "Dept. of Social Svcs/Human Resources Administration",
+      331
+    ],
+    [
+      "Administration for Children's Services",
+      321
     ],
     [
       "POLICE DEPARTMENT",
       315
     ],
     [
-      "Parks and Recreation",
-      279
-    ],
-    [
-      "Homeless Services",
-      277
+      "Health and Mental Hygiene",
+      283
     ],
     [
       "Section 75",
@@ -159,40 +128,64 @@
       261
     ],
     [
-      "Design and Construction",
-      252
+      "DEPARTMENT OF TRANSPORTATION (DOT)",
+      245
     ],
     [
-      "Aging",
-      231
+      "Environmental Protection",
+      242
     ],
     [
       "Business Integrity Commission",
-      224
+      222
     ],
     [
-      "Information Technology and Telecommunications",
-      216
+      "DEPARTMENT OF SMALL BUSINESS SERVICES (SBS)",
+      203
     ],
     [
-      "Office of the Mayor",
-      214
+      "Aging",
+      193
     ],
     [
-      "Housing Preservation and Development",
-      209
+      "Transportation",
+      191
     ],
     [
       "PCS - DOHMH",
       189
     ],
     [
-      "Sanitation",
-      187
+      "Homeless Services",
+      179
     ],
     [
-      "DOI",
-      175
+      "Mayor's Office of Contract Services",
+      173
+    ],
+    [
+      "DEPARTMENT OF PARKS AND RECREATION (DPR)",
+      164
+    ],
+    [
+      "HOUSING PRESERVATION & DEVELOPMENT (HPD)",
+      153
+    ],
+    [
+      "Design and Construction",
+      145
+    ],
+    [
+      "DEPT. OF BUILDINGS",
+      142
+    ],
+    [
+      "Parks and Recreation",
+      140
+    ],
+    [
+      "ECONOMIC DEVELOPMENT CORPORATION (EDC)",
+      140
     ]
   ]
 }
