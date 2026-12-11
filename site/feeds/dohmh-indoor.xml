@@ -1,97 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>The Rest of the Record — DOHMH Indoor Complaints</title><link>https://joshgreenman1973.github.io/nyc-decisions/feeds/dohmh-indoor.xml</link><description>The Rest of the Record feed: The Rest of the Record — DOHMH Indoor Complaints</description><atom:link href="https://joshgreenman1973.github.io/nyc-decisions/feeds/dohmh-indoor.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Thu, 10 Dec 2026 22:04:16 +0000</lastBuildDate><item><title>DOHMH indoor complaint #T-26-12-08-0276: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0276</link><description>Outcome: 05-Close
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>The Rest of the Record — DOHMH Indoor Complaints</title><link>https://joshgreenman1973.github.io/nyc-decisions/feeds/dohmh-indoor.xml</link><description>The Rest of the Record feed: The Rest of the Record — DOHMH Indoor Complaints</description><atom:link href="https://joshgreenman1973.github.io/nyc-decisions/feeds/dohmh-indoor.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Fri, 11 Dec 2026 23:02:51 +0000</lastBuildDate><item><title>DOHMH indoor complaint #T-26-12-09-0321: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0321</link><description>Outcome: 04-Action Taken
 
-Ventilation / Manhattan, 10017</description><guid isPermaLink="false">dohmh-indoor-50eb5561c4fc</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0278: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0278</link><description>Outcome: 05-Close
-
-Ventilation / Manhattan, 10022</description><guid isPermaLink="false">dohmh-indoor-9192f08125d4</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0277: Mold</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0277</link><description>Outcome: 04-Action Taken
-
-Public Complaint - Comm Location / Manhattan, 10013</description><guid isPermaLink="false">dohmh-indoor-a035862751be</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0279: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0279</link><description>Outcome: 04-Action Taken
-
-Dust from Construction / Manhattan, 10128</description><guid isPermaLink="false">dohmh-indoor-37df78559f93</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0280: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0280</link><description>Outcome: 05-Close
-
-Ventilation / Bronx, 10466</description><guid isPermaLink="false">dohmh-indoor-384777507c00</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0282: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0282</link><description>Outcome: 05-Close
-
-Sewage Odor / Brooklyn, 11224</description><guid isPermaLink="false">dohmh-indoor-4d891fcaf664</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0283: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0283</link><description>Outcome: 04-Action Taken
-
-Chemical Vapors/Gases/Odors / Bronx, 10453</description><guid isPermaLink="false">dohmh-indoor-4ac057195d48</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0281: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0281</link><description>Outcome: 04-Action Taken
-
-Dust from Construction / Brooklyn, 11221</description><guid isPermaLink="false">dohmh-indoor-13aac65c2c24</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0284: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0284</link><description>Outcome: 05-Close
-
-Chemical Vapors/Gases/Odors / Brooklyn, 11238</description><guid isPermaLink="false">dohmh-indoor-72e299e15a9a</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0285: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0285</link><description>Outcome: 05-Close
-
-Ventilation / Brooklyn, 11212</description><guid isPermaLink="false">dohmh-indoor-66a9ce153fed</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0286: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0286</link><description>Outcome: 05-Close
-
-Dust from Construction / Brooklyn, 11249</description><guid isPermaLink="false">dohmh-indoor-8c70fe692327</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0287: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0287</link><description>Outcome: 04-Action Taken
-
-Sewage Odor / Brooklyn, 11213</description><guid isPermaLink="false">dohmh-indoor-9780648fb6b4</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0289: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0289</link><description>Outcome: 05-Close
-
-Chemical Vapors/Gases/Odors / Staten Island, 10306</description><guid isPermaLink="false">dohmh-indoor-7d63a4016d0b</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0288: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0288</link><description>Outcome: 04-Action Taken
-
-Chemical Vapors/Gases/Odors / Brooklyn, 11217</description><guid isPermaLink="false">dohmh-indoor-f63bc4ce9b49</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0290: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0290</link><description>Outcome: 04-Action Taken
-
-Other (Explain Below) / Queens, 11373</description><guid isPermaLink="false">dohmh-indoor-7c77128fca14</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0291: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0291</link><description>Outcome: 04-Action Taken
-
-Chemical Vapors/Gases/Odors / Bronx, 10453</description><guid isPermaLink="false">dohmh-indoor-0cd3d9d446f0</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0292: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0292</link><description>Outcome: 04-Action Taken
-
-Dust from Construction / Manhattan, 10013</description><guid isPermaLink="false">dohmh-indoor-bbde740a972e</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0293: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0293</link><description>Outcome: 04-Action Taken
-
-Chemical Vapors/Gases/Odors / Queens, 11422</description><guid isPermaLink="false">dohmh-indoor-9a859f9f6723</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-08-0294: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-08-0294</link><description>Outcome: 04-Action Taken
-
-Chemical Vapors/Gases/Odors / Manhattan, 10009</description><guid isPermaLink="false">dohmh-indoor-3f03914fa55c</guid><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0295: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0295</link><description>Outcome: 04-Action Taken
-
-Other (Explain Below) / Bronx, 10467</description><guid isPermaLink="false">dohmh-indoor-ec1be01f02cd</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0296: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0296</link><description>Outcome: 05-Close
-
-Chemical Vapors/Gases/Odors / Queens, 11374</description><guid isPermaLink="false">dohmh-indoor-01aa49302650</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0297: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0297</link><description>Outcome: 05-Close
-
-Ventilation / Manhattan, 10003</description><guid isPermaLink="false">dohmh-indoor-06af3cd60c50</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0298: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0298</link><description>Outcome: 04-Action Taken
-
-Chemical Vapors/Gases/Odors / Manhattan, 10039</description><guid isPermaLink="false">dohmh-indoor-4cc89256284e</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0299: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0299</link><description>Outcome: 05-Close
-
-Dust from Construction / Bronx, 10459</description><guid isPermaLink="false">dohmh-indoor-871d387f725f</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0300: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0300</link><description>Outcome: 04-Action Taken
-
-Sewage Odor / Manhattan, 10035</description><guid isPermaLink="false">dohmh-indoor-366883dcf8ae</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0301: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0301</link><description>Outcome: 05-Close
-
-Other (Explain Below) / Brooklyn, 11226</description><guid isPermaLink="false">dohmh-indoor-e7c5258f5f7d</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0302: Mold</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0302</link><description>Outcome: 01-New/Open
-
-Public Complaint - Comm Location / Queens, 11432</description><guid isPermaLink="false">dohmh-indoor-8f12718db440</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0303: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0303</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Brooklyn, 11223</description><guid isPermaLink="false">dohmh-indoor-2abd752459ca</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0304: Asbestos</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0304</link><description>Outcome: 01-New/Open
-
-N/A / Queens, 11106</description><guid isPermaLink="false">dohmh-indoor-b343b75373b9</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0305: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0305</link><description>Outcome: 01-New/Open
-
-Other (Explain Below) / Bronx, 10454</description><guid isPermaLink="false">dohmh-indoor-483280ba1234</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0306: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0306</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Manhattan, 10002</description><guid isPermaLink="false">dohmh-indoor-dce2c07fab99</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0307: Mold</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0307</link><description>Outcome: 01-New/Open
-
-Public Complaint - Comm Location / Queens, 11366</description><guid isPermaLink="false">dohmh-indoor-94a7104b5dc3</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0309: Mold</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0309</link><description>Outcome: 01-New/Open
-
-Public Complaint - Comm Location / Queens, 11366</description><guid isPermaLink="false">dohmh-indoor-77568aeb2f80</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0308: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0308</link><description>Outcome: 01-New/Open
-
-Ventilation / Manhattan, 10044</description><guid isPermaLink="false">dohmh-indoor-dbac1fcdb240</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0310: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0310</link><description>Outcome: 01-New/Open
-
-Other (Explain Below) / Bronx, 10451</description><guid isPermaLink="false">dohmh-indoor-957579a37b6d</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0311: Asbestos</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0311</link><description>Outcome: 01-New/Open
-
-N/A / Queens, 11102</description><guid isPermaLink="false">dohmh-indoor-1a958946fc31</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0312: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0312</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Bronx, 10465</description><guid isPermaLink="false">dohmh-indoor-f73209675788</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0313: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0313</link><description>Outcome: 01-New/Open
-
-Chemical Vapors/Gases/Odors / Bronx, 10475</description><guid isPermaLink="false">dohmh-indoor-63437122a390</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0314: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0314</link><description>Outcome: 01-New/Open
-
-Chemical Vapors/Gases/Odors / Queens, 11368</description><guid isPermaLink="false">dohmh-indoor-4a10481e6c51</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0315: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0315</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Brooklyn, 11224</description><guid isPermaLink="false">dohmh-indoor-b18553832c30</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0316: Asbestos</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0316</link><description>Outcome: 01-New/Open
-
-N/A / Bronx, 10463</description><guid isPermaLink="false">dohmh-indoor-b77e9a5cae44</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0317: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0317</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Queens, 11427</description><guid isPermaLink="false">dohmh-indoor-52571f3aaf99</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0318: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0318</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Manhattan, 10065</description><guid isPermaLink="false">dohmh-indoor-d6343d546b99</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0319: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0319</link><description>Outcome: 01-New/Open
-
-Sewage Odor / Brooklyn, 11203</description><guid isPermaLink="false">dohmh-indoor-affd19a9d5f4</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0320: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0320</link><description>Outcome: 01-New/Open
-
-Unsafe Mold Cleanup / Manhattan, 10035</description><guid isPermaLink="false">dohmh-indoor-d23c2be351a1</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0321: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0321</link><description>Outcome: 01-New/Open
-
-Dust from Construction / Brooklyn, 11236</description><guid isPermaLink="false">dohmh-indoor-228de9e50cc3</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0322: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0322</link><description>Outcome: 01-New/Open
+Dust from Construction / Brooklyn, 11236</description><guid isPermaLink="false">dohmh-indoor-228de9e50cc3</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0322: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0322</link><description>Outcome: 04-Action Taken
 
 Chemical Vapors/Gases/Odors / Bronx, 10456</description><guid isPermaLink="false">dohmh-indoor-c65a248142cb</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-09-0324: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-09-0324</link><description>Outcome: 01-New/Open
 
@@ -99,4 +9,94 @@ Chemical Vapors/Gases/Odors / Bronx, 10462</description><guid isPermaLink="false
 
 Ventilation / Manhattan, 10002</description><guid isPermaLink="false">dohmh-indoor-1ad2f209c1eb</guid><pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0325: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0325</link><description>Outcome: 01-New/Open
 
-Chemical Vapors/Gases/Odors / Manhattan, 10065</description><guid isPermaLink="false">dohmh-indoor-f03e194843e7</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>
+Chemical Vapors/Gases/Odors / Manhattan, 10065</description><guid isPermaLink="false">dohmh-indoor-f03e194843e7</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0326: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0326</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Bronx, 10462</description><guid isPermaLink="false">dohmh-indoor-d4d24851cb3c</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0327: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0327</link><description>Outcome: 04-Action Taken
+
+Sewage Odor / Bronx, 10451</description><guid isPermaLink="false">dohmh-indoor-df9086c6ae14</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0328: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0328</link><description>Outcome: 04-Action Taken
+
+Chemical Vapors/Gases/Odors / Brooklyn, 11221</description><guid isPermaLink="false">dohmh-indoor-8f5f12f652f5</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0329: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0329</link><description>Outcome: 05-Close
+
+Other (Explain Below) / Bronx, 10466</description><guid isPermaLink="false">dohmh-indoor-5aa33976b518</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0330: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0330</link><description>Outcome: 05-Close
+
+Ventilation / Brooklyn, 11225</description><guid isPermaLink="false">dohmh-indoor-ba4e211e8f32</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0331: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0331</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Bronx, 10454</description><guid isPermaLink="false">dohmh-indoor-c8f2a22fedc0</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0332: Mold</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0332</link><description>Outcome: 04-Action Taken
+
+Public Complaint - Comm Location / Brooklyn, 11237</description><guid isPermaLink="false">dohmh-indoor-d30d81fb4327</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0333: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0333</link><description>Outcome: 05-Close
+
+Other (Explain Below) / Bronx, 10471</description><guid isPermaLink="false">dohmh-indoor-ddbe83f939cb</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0334: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0334</link><description>Outcome: 05-Close
+
+Human Feces / Bronx, 10453</description><guid isPermaLink="false">dohmh-indoor-57019e387702</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0335: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0335</link><description>Outcome: 04-Action Taken
+
+Sewage Odor / Brooklyn, 11237</description><guid isPermaLink="false">dohmh-indoor-64d1ae6b8bb4</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0336: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0336</link><description>Outcome: 04-Action Taken
+
+Sewage Odor / Manhattan, 10031</description><guid isPermaLink="false">dohmh-indoor-7336afa65d08</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0337: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0337</link><description>Outcome: 04-Action Taken
+
+Dust from Construction / Manhattan, 10007</description><guid isPermaLink="false">dohmh-indoor-ee3954e35477</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0338: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0338</link><description>Outcome: 03-Assigned
+
+Chemical Vapors/Gases/Odors / Bronx, 10462</description><guid isPermaLink="false">dohmh-indoor-dce33fe09704</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0339: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0339</link><description>Outcome: 04-Action Taken
+
+Chemical Vapors/Gases/Odors / Bronx, 10457</description><guid isPermaLink="false">dohmh-indoor-a8b5c5bea4d6</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0340: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0340</link><description>Outcome: 05-Close
+
+Ventilation / Manhattan, 10044</description><guid isPermaLink="false">dohmh-indoor-b15915a8b7c9</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0342: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0342</link><description>Outcome: 04-Action Taken
+
+Chemical Vapors/Gases/Odors / Bronx, 10458</description><guid isPermaLink="false">dohmh-indoor-6f4763ba2c59</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0341: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0341</link><description>Outcome: 04-Action Taken
+
+Dust from Construction / Brooklyn, 11213</description><guid isPermaLink="false">dohmh-indoor-5a7cb8b3ecd6</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0343: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0343</link><description>Outcome: 04-Action Taken
+
+Sewage Odor / Bronx, 10462</description><guid isPermaLink="false">dohmh-indoor-e201fedd269f</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0344: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0344</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Queens, 11377</description><guid isPermaLink="false">dohmh-indoor-ebbc7df5c296</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0345: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0345</link><description>Outcome: 05-Close
+
+Other (Explain Below) / Bronx, 10474</description><guid isPermaLink="false">dohmh-indoor-edce20b45399</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0346: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0346</link><description>Outcome: 03-Assigned
+
+Chemical Vapors/Gases/Odors / Brooklyn, 11231</description><guid isPermaLink="false">dohmh-indoor-0931c9dc4d9f</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0347: Asbestos</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0347</link><description>Outcome: 03-Assigned
+
+N/A / Queens, 11375</description><guid isPermaLink="false">dohmh-indoor-dd7a5923196b</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0348: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0348</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Bronx, 10463</description><guid isPermaLink="false">dohmh-indoor-8d073565881d</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0349: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0349</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Manhattan, 10035</description><guid isPermaLink="false">dohmh-indoor-fe286cbf466a</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0350: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0350</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Queens, 11379</description><guid isPermaLink="false">dohmh-indoor-a9ccd668ea33</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0351: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0351</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Brooklyn, 11216</description><guid isPermaLink="false">dohmh-indoor-b519543194b9</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0352: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0352</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Brooklyn, 11207</description><guid isPermaLink="false">dohmh-indoor-904151f1019f</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0354: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0354</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Brooklyn, 11212</description><guid isPermaLink="false">dohmh-indoor-fcb15f6de705</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0353: Asbestos</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0353</link><description>Outcome: 01-New/Open
+
+N/A / Brooklyn, 11233</description><guid isPermaLink="false">dohmh-indoor-cb4aa039d3d8</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0355: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0355</link><description>Outcome: 01-New/Open
+
+Other (Explain Below) / Bronx, 10454</description><guid isPermaLink="false">dohmh-indoor-d1c6148b3093</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0356: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0356</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Brooklyn, 11233</description><guid isPermaLink="false">dohmh-indoor-519a3f204f73</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0357: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0357</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Queens, 11375</description><guid isPermaLink="false">dohmh-indoor-7f64cfe6a44b</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0358: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0358</link><description>Outcome: 01-New/Open
+
+Dust from Construction / Brooklyn, 11230</description><guid isPermaLink="false">dohmh-indoor-7332948f306e</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0359: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0359</link><description>Outcome: 01-New/Open
+
+Other (Explain Below) / Queens, 11691</description><guid isPermaLink="false">dohmh-indoor-59d9282f79c3</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0360: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0360</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Bronx, 10475</description><guid isPermaLink="false">dohmh-indoor-c6eed2592d28</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0361: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0361</link><description>Outcome: 01-New/Open
+
+Dust from Construction / Queens, 11385</description><guid isPermaLink="false">dohmh-indoor-861d02effd40</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0362: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0362</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Manhattan, 10011</description><guid isPermaLink="false">dohmh-indoor-76fdcbcfddfa</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0363: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0363</link><description>Outcome: 01-New/Open
+
+Ventilation / Manhattan, 10011</description><guid isPermaLink="false">dohmh-indoor-52968cf7d714</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0364: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0364</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Manhattan, 10065</description><guid isPermaLink="false">dohmh-indoor-67e686589350</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0365: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0365</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Queens, 11375</description><guid isPermaLink="false">dohmh-indoor-a8d6d1ce1786</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0366: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0366</link><description>Outcome: 01-New/Open
+
+Other (Explain Below) / Queens, 11417</description><guid isPermaLink="false">dohmh-indoor-e51aa83bbde4</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-10-0367: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-10-0367</link><description>Outcome: 01-New/Open
+
+Sewage Odor / Manhattan, 10023</description><guid isPermaLink="false">dohmh-indoor-75f612c96729</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-11-0368: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-11-0368</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Brooklyn, 11204</description><guid isPermaLink="false">dohmh-indoor-8f4b296f65cb</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-11-0369: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-11-0369</link><description>Outcome: 01-New/Open
+
+Chemical Vapors/Gases/Odors / Queens, 11368</description><guid isPermaLink="false">dohmh-indoor-3ad0dbf18c30</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate></item><item><title>DOHMH indoor complaint #T-26-12-11-0370: Indoor Air Quality</title><link>https://data.cityofnewyork.us/d/9jgj-bmct/explore?q=T-26-12-11-0370</link><description>Outcome: 01-New/Open
+
+Ventilation / Staten Island, 10303</description><guid isPermaLink="false">dohmh-indoor-f8d12061cc41</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>
