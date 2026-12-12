@@ -1,6 +1,6 @@
 {
-  "total": 139526,
-  "updated_at": "2026-12-11T23:02:51Z",
+  "total": 138925,
+  "updated_at": "2026-12-12T21:43:08Z",
   "sources": [
     {
       "key": "oath-trials",
@@ -19,8 +19,8 @@
     {
       "key": "ccrb",
       "label": "CCRB Complaints",
-      "count": 8397,
-      "shard_bytes": 3249078,
+      "count": 8370,
+      "shard_bytes": 3238591,
       "coverage": "Last 2 years (capped 15,000)"
     },
     {
@@ -40,15 +40,15 @@
     {
       "key": "crol",
       "label": "City Record Online",
-      "count": 8120,
-      "shard_bytes": 12897437,
+      "count": 8094,
+      "shard_bytes": 12866076,
       "coverage": "Last 365 days, substantive notices only (capped 15,000)"
     },
     {
       "key": "hpd-violations",
       "label": "HPD Class C Violations",
-      "count": 15000,
-      "shard_bytes": 8934335,
+      "count": 14468,
+      "shard_bytes": 8630606,
       "coverage": "Last 90 days (capped 15,000); live lookup by address covers all classes"
     },
     {
@@ -82,8 +82,8 @@
     {
       "key": "dcwp-complaints",
       "label": "DCWP Consumer Complaints",
-      "count": 24977,
-      "shard_bytes": 11870294,
+      "count": 24961,
+      "shard_bytes": 11862832,
       "coverage": "Last 5 years (capped 25,000)"
     },
     {
@@ -97,7 +97,7 @@
       "key": "nyc-comptroller",
       "label": "NYC Comptroller",
       "count": 500,
-      "shard_bytes": 1828351,
+      "shard_bytes": 1828522,
       "coverage": "Most recent 500 reports"
     },
     {
@@ -111,11 +111,11 @@
   "top_agencies": [
     [
       "DCWP",
-      24977
+      24961
     ],
     [
       "NYPD",
-      23996
+      23969
     ],
     [
       "NYC Department of Health",
@@ -123,7 +123,7 @@
     ],
     [
       "HPD",
-      15000
+      14468
     ],
     [
       "NYC City Council",
@@ -131,7 +131,7 @@
     ],
     [
       "Police Department",
-      6895
+      6894
     ],
     [
       "Department of Correction",
@@ -203,7 +203,7 @@
     ],
     [
       "Dept. of Social Svcs/Human Resources Administration",
-      528
+      526
     ],
     [
       "Forfeiture",
@@ -214,16 +214,16 @@
       500
     ],
     [
-      "Health and Mental Hygiene",
-      461
-    ],
-    [
       "POLICE DEPARTMENT",
       460
     ],
     [
+      "Health and Mental Hygiene",
+      460
+    ],
+    [
       "Administration for Children's Services",
-      432
+      430
     ],
     [
       "Department of Environmental Protection",
