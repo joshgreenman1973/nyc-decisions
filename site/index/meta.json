@@ -1,6 +1,6 @@
 {
-  "total": 141901,
-  "updated_at": "2026-12-17T12:34:54Z",
+  "total": 141616,
+  "updated_at": "2026-12-18T12:07:39Z",
   "sources": [
     {
       "key": "oath-trials",
@@ -13,14 +13,14 @@
       "key": "oath-hearings",
       "label": "OATH Hearings (summons)",
       "count": 9999,
-      "shard_bytes": 5002537,
+      "shard_bytes": 5062795,
       "coverage": "Last 180 days (capped 10,000)"
     },
     {
       "key": "ccrb",
       "label": "CCRB Complaints",
-      "count": 8270,
-      "shard_bytes": 3199713,
+      "count": 8256,
+      "shard_bytes": 3194179,
       "coverage": "Last 2 years (capped 15,000)"
     },
     {
@@ -40,15 +40,15 @@
     {
       "key": "crol",
       "label": "City Record Online",
-      "count": 8090,
-      "shard_bytes": 12856715,
+      "count": 8089,
+      "shard_bytes": 12872393,
       "coverage": "Last 365 days, substantive notices only (capped 15,000)"
     },
     {
       "key": "hpd-violations",
       "label": "HPD Class C Violations",
-      "count": 14938,
-      "shard_bytes": 8917204,
+      "count": 14815,
+      "shard_bytes": 8836224,
       "coverage": "Last 90 days (capped 15,000); live lookup by address covers all classes"
     },
     {
@@ -76,22 +76,15 @@
       "key": "dohmh-indoor",
       "label": "DOHMH Indoor Complaints",
       "count": 20000,
-      "shard_bytes": 9073121,
+      "shard_bytes": 9073110,
       "coverage": "Last 5 years (capped 20,000)"
     },
     {
       "key": "dcwp-complaints",
       "label": "DCWP Consumer Complaints",
-      "count": 24949,
-      "shard_bytes": 11856997,
+      "count": 24977,
+      "shard_bytes": 11870412,
       "coverage": "Last 5 years (capped 25,000)"
-    },
-    {
-      "key": "doi",
-      "label": "DOI Reports",
-      "count": 175,
-      "shard_bytes": 70615,
-      "coverage": "All reports, 2002\u2013present (via Wayback CDX)"
     },
     {
       "key": "nyc-comptroller",
@@ -111,11 +104,11 @@
   "top_agencies": [
     [
       "DCWP",
-      24949
+      24977
     ],
     [
       "NYPD",
-      23866
+      23852
     ],
     [
       "NYC Department of Health",
@@ -123,7 +116,7 @@
     ],
     [
       "HPD",
-      14938
+      14815
     ],
     [
       "NYC City Council",
@@ -131,7 +124,7 @@
     ],
     [
       "Police Department",
-      6894
+      6892
     ],
     [
       "Department of Correction",
@@ -147,7 +140,7 @@
     ],
     [
       "SANITATION OTHERS",
-      2657
+      2246
     ],
     [
       "Department of Education",
@@ -155,35 +148,35 @@
     ],
     [
       "Fire Department",
-      1248
+      1247
+    ],
+    [
+      "FIRE DEPARTMENT OF NYC",
+      1136
     ],
     [
       "Department of Sanitation",
       1120
     ],
     [
-      "FIRE DEPARTMENT OF NYC",
-      1078
-    ],
-    [
       "DEP - BUREAU OF ENV. COMPLIANC",
-      932
+      1075
     ],
     [
       "DEPT. OF BUILDINGS",
-      918
-    ],
-    [
-      "DEPT OF TRANSPORTATION",
-      889
+      1067
     ],
     [
       "DOS - ENFORCEMENT AGENTS",
-      857
+      958
+    ],
+    [
+      "POLICE DEPARTMENT",
+      819
     ],
     [
       "Youth and Community Development",
-      781
+      782
     ],
     [
       "Department of Parks & Recration",
@@ -198,24 +191,20 @@
       631
     ],
     [
-      "POLICE DEPARTMENT",
-      588
+      "DEPT OF TRANSPORTATION",
+      573
     ],
     [
       "Citywide Administrative Services",
-      556
+      557
     ],
     [
       "Dept. of Social Svcs/Human Resources Administration",
-      533
+      536
     ],
     [
       "Forfeiture",
       512
-    ],
-    [
-      "MISCELLANEOUS AGENCIES",
-      504
     ],
     [
       "NYC Comptroller",
@@ -223,10 +212,14 @@
     ],
     [
       "Health and Mental Hygiene",
-      458
+      456
     ],
     [
-      "Administration for Children's Services",
+      "PCS - DOHMH",
+      443
+    ],
+    [
+      "Department of Environmental Protection",
       424
     ]
   ]
