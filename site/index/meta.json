@@ -1,6 +1,6 @@
 {
-  "total": 141557,
-  "updated_at": "2026-12-24T13:23:14Z",
+  "total": 141664,
+  "updated_at": "2026-12-25T13:14:29Z",
   "sources": [
     {
       "key": "oath-trials",
@@ -12,22 +12,22 @@
     {
       "key": "oath-hearings",
       "label": "OATH Hearings (summons)",
-      "count": 9753,
-      "shard_bytes": 4754276,
+      "count": 10000,
+      "shard_bytes": 4884173,
       "coverage": "Last 180 days (capped 10,000)"
     },
     {
       "key": "ccrb",
       "label": "CCRB Complaints",
-      "count": 8261,
-      "shard_bytes": 3196435,
+      "count": 8285,
+      "shard_bytes": 3205558,
       "coverage": "Last 2 years (capped 15,000)"
     },
     {
       "key": "ccrb-penalties",
       "label": "CCRB Penalty Recommendations",
       "count": 15642,
-      "shard_bytes": 7213753,
+      "shard_bytes": 7213661,
       "coverage": "All available (capped 20,000)"
     },
     {
@@ -40,15 +40,15 @@
     {
       "key": "crol",
       "label": "City Record Online",
-      "count": 8088,
-      "shard_bytes": 12875867,
+      "count": 8071,
+      "shard_bytes": 12866412,
       "coverage": "Last 365 days, substantive notices only (capped 15,000)"
     },
     {
       "key": "hpd-violations",
       "label": "HPD Class C Violations",
-      "count": 14984,
-      "shard_bytes": 8940919,
+      "count": 14678,
+      "shard_bytes": 8770961,
       "coverage": "Last 90 days (capped 15,000); live lookup by address covers all classes"
     },
     {
@@ -76,15 +76,22 @@
       "key": "dohmh-indoor",
       "label": "DOHMH Indoor Complaints",
       "count": 20000,
-      "shard_bytes": 9073209,
+      "shard_bytes": 9073100,
       "coverage": "Last 5 years (capped 20,000)"
     },
     {
       "key": "dcwp-complaints",
       "label": "DCWP Consumer Complaints",
-      "count": 24964,
-      "shard_bytes": 11864121,
+      "count": 24948,
+      "shard_bytes": 11856165,
       "coverage": "Last 5 years (capped 25,000)"
+    },
+    {
+      "key": "doi",
+      "label": "DOI Reports",
+      "count": 175,
+      "shard_bytes": 70615,
+      "coverage": "All reports, 2002\u2013present (via Wayback CDX)"
     },
     {
       "key": "nyc-comptroller",
@@ -104,11 +111,11 @@
   "top_agencies": [
     [
       "DCWP",
-      24964
+      24948
     ],
     [
       "NYPD",
-      23903
+      23927
     ],
     [
       "NYC Department of Health",
@@ -116,7 +123,7 @@
     ],
     [
       "HPD",
-      14984
+      14678
     ],
     [
       "NYC City Council",
@@ -124,7 +131,7 @@
     ],
     [
       "Police Department",
-      6894
+      6892
     ],
     [
       "Department of Correction",
@@ -136,7 +143,7 @@
     ],
     [
       "SANITATION OTHERS",
-      3670
+      3655
     ],
     [
       "Other",
@@ -144,7 +151,7 @@
     ],
     [
       "DOS - ENFORCEMENT AGENTS",
-      1636
+      1748
     ],
     [
       "Department of Education",
@@ -159,24 +166,24 @@
       1120
     ],
     [
-      "POLICE DEPARTMENT",
-      827
-    ],
-    [
       "DEP - BUREAU OF ENV. COMPLIANC",
-      815
+      831
     ],
     [
       "Youth and Community Development",
-      781
+      779
+    ],
+    [
+      "POLICE DEPARTMENT",
+      775
+    ],
+    [
+      "FIRE DEPARTMENT OF NYC",
+      772
     ],
     [
       "Department of Parks & Recration",
       759
-    ],
-    [
-      "FIRE DEPARTMENT OF NYC",
-      699
     ],
     [
       "NY Public Employment Relations Board",
@@ -188,11 +195,15 @@
     ],
     [
       "Citywide Administrative Services",
-      568
+      564
+    ],
+    [
+      "DEPT. OF BUILDINGS",
+      539
     ],
     [
       "Dept. of Social Svcs/Human Resources Administration",
-      528
+      525
     ],
     [
       "NYC Comptroller",
@@ -204,19 +215,15 @@
     ],
     [
       "Health and Mental Hygiene",
-      462
+      463
     ],
     [
       "Administration for Children's Services",
-      427
+      425
     ],
     [
       "Department of Environmental Protection",
       424
-    ],
-    [
-      "DEPT. OF BUILDINGS",
-      422
     ],
     [
       "HOUSING PRESERVATION AND DEVELOPMENT (HPD)",
