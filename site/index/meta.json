@@ -1,26 +1,26 @@
 {
-  "total": 141786,
-  "updated_at": "2026-12-26T12:34:54Z",
+  "total": 141595,
+  "updated_at": "2026-12-27T12:45:49Z",
   "sources": [
     {
       "key": "oath-trials",
       "label": "OATH Trials (incl. NYPD discipline)",
-      "count": 1534,
-      "shard_bytes": 655152,
+      "count": 1533,
+      "shard_bytes": 654724,
       "coverage": "Last 5 years (capped 20,000)"
     },
     {
       "key": "oath-hearings",
       "label": "OATH Hearings (summons)",
-      "count": 9948,
-      "shard_bytes": 4894209,
+      "count": 9988,
+      "shard_bytes": 5012335,
       "coverage": "Last 180 days (capped 10,000)"
     },
     {
       "key": "ccrb",
       "label": "CCRB Complaints",
-      "count": 8281,
-      "shard_bytes": 3204002,
+      "count": 8267,
+      "shard_bytes": 3198641,
       "coverage": "Last 2 years (capped 15,000)"
     },
     {
@@ -40,15 +40,15 @@
     {
       "key": "crol",
       "label": "City Record Online",
-      "count": 8071,
-      "shard_bytes": 12860344,
+      "count": 8054,
+      "shard_bytes": 12841453,
       "coverage": "Last 365 days, substantive notices only (capped 15,000)"
     },
     {
       "key": "hpd-violations",
       "label": "HPD Class C Violations",
-      "count": 15000,
-      "shard_bytes": 8938488,
+      "count": 14642,
+      "shard_bytes": 8731956,
       "coverage": "Last 90 days (capped 15,000); live lookup by address covers all classes"
     },
     {
@@ -82,15 +82,22 @@
     {
       "key": "dcwp-complaints",
       "label": "DCWP Consumer Complaints",
-      "count": 24979,
-      "shard_bytes": 11871370,
+      "count": 24963,
+      "shard_bytes": 11863501,
       "coverage": "Last 5 years (capped 25,000)"
+    },
+    {
+      "key": "doi",
+      "label": "DOI Reports",
+      "count": 175,
+      "shard_bytes": 70615,
+      "coverage": "All reports, 2002\u2013present (via Wayback CDX)"
     },
     {
       "key": "nyc-comptroller",
       "label": "NYC Comptroller",
       "count": 500,
-      "shard_bytes": 1828567,
+      "shard_bytes": 1825015,
       "coverage": "Most recent 500 reports"
     },
     {
@@ -104,11 +111,11 @@
   "top_agencies": [
     [
       "DCWP",
-      24979
+      24963
     ],
     [
       "NYPD",
-      23923
+      23909
     ],
     [
       "NYC Department of Health",
@@ -116,7 +123,7 @@
     ],
     [
       "HPD",
-      15000
+      14642
     ],
     [
       "NYC City Council",
@@ -124,7 +131,7 @@
     ],
     [
       "Police Department",
-      6892
+      6890
     ],
     [
       "Department of Correction",
@@ -135,16 +142,16 @@
       4172
     ],
     [
-      "SANITATION OTHERS",
-      3336
-    ],
-    [
       "Other",
       2744
     ],
     [
+      "SANITATION OTHERS",
+      2665
+    ],
+    [
       "DOS - ENFORCEMENT AGENTS",
-      1671
+      1348
     ],
     [
       "Department of Education",
@@ -152,27 +159,31 @@
     ],
     [
       "Fire Department",
-      1249
+      1248
+    ],
+    [
+      "FIRE DEPARTMENT OF NYC",
+      1191
+    ],
+    [
+      "DEP - BUREAU OF ENV. COMPLIANC",
+      1177
     ],
     [
       "Department of Sanitation",
       1120
     ],
     [
-      "FIRE DEPARTMENT OF NYC",
-      1040
-    ],
-    [
-      "DEP - BUREAU OF ENV. COMPLIANC",
-      876
-    ],
-    [
       "Youth and Community Development",
-      781
+      780
     ],
     [
       "Department of Parks & Recration",
       759
+    ],
+    [
+      "DEPT. OF BUILDINGS",
+      681
     ],
     [
       "NY Public Employment Relations Board",
@@ -183,40 +194,36 @@
       632
     ],
     [
-      "DEPT. OF BUILDINGS",
-      586
+      "POLICE DEPARTMENT",
+      620
     ],
     [
       "Citywide Administrative Services",
-      564
+      561
     ],
     [
       "Dept. of Social Svcs/Human Resources Administration",
       525
     ],
     [
-      "POLICE DEPARTMENT",
+      "NYC Comptroller",
       500
     ],
     [
-      "NYC Comptroller",
-      500
+      "DEPT OF TRANSPORTATION",
+      498
     ],
     [
       "Forfeiture",
       495
     ],
     [
+      "PCS - DOHMH",
+      464
+    ],
+    [
       "Health and Mental Hygiene",
       463
-    ],
-    [
-      "DEPT OF TRANSPORTATION",
-      461
-    ],
-    [
-      "Administration for Children's Services",
-      425
     ],
     [
       "Department of Environmental Protection",
